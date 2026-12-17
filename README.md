@@ -174,7 +174,8 @@ pytest tests/
 
 ## 📸 Screenshots
 
-<!-- Add images to docs/screenshots and uncomment: -->
+<img width="1563" height="1151" alt="image" src="https://github.com/user-attachments/assets/f4e79fef-15fe-4b2c-b5d0-26b300139d74" />
+
 <!-- | Admin dashboard | Appointments |
 |---|---|
 | ![Admin](docs/screenshots/admin.png) | ![Appointments](docs/screenshots/appointments.png) | -->
