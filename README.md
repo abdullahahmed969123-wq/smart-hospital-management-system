@@ -173,8 +173,12 @@ pytest tests/
 ```
 
 ## 📸 Screenshots
+<img width="2553" height="1208" alt="image" src="https://github.com/user-attachments/assets/1458c32c-a375-42bb-9b60-cb63e4e8232c" />
+<img width="2536" height="1214" alt="image" src="https://github.com/user-attachments/assets/4b8420b7-097c-4dab-8b54-1805bbc90f7a" />
+<img width="2549" height="1205" alt="image" src="https://github.com/user-attachments/assets/3b444ccc-7d58-4dbb-a323-dddef90c0f5e" />
+<img width="811" height="540" alt="image" src="https://github.com/user-attachments/assets/bad2f3ce-c0d7-4077-a19a-66057211a421" />
+<img width="2553" height="1210" alt="image" src="https://github.com/user-attachments/assets/9935fc9a-ebc3-412f-9042-2e53f7989e67" />
 
-<img width="1563" height="1151" alt="image" src="https://github.com/user-attachments/assets/f4e79fef-15fe-4b2c-b5d0-26b300139d74" />
 
 <!-- | Admin dashboard | Appointments |
 |---|---|
