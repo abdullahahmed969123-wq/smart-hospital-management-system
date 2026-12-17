@@ -24,7 +24,7 @@ We are committed to fostering a welcoming and inclusive community for everyone.
 
 ## 🔍 Reporting
 
-If you experience or witness unacceptable behavior, please email **abhisek2004panda@gmail.com**.  
+If you experience or witness unacceptable behavior, please email **abdullah1421khan@gmail.com**.  
 All reports will be kept confidential and handled promptly.
 
 ---
